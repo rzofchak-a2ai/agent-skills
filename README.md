@@ -1,6 +1,6 @@
 # Agent skills for engineering reviews
 
-Four opt-in Codex skills for reviewing plans, implementations, architecture, and groups of pull requests. One developer or agent proposes and implements the work. A separate reviewer checks the claims. The project owner decides what to change and when to ship.
+Four opt-in skills for reviewing plans, implementations, architecture, and groups of pull requests. One developer or agent proposes and implements the work. A separate reviewer checks the claims. The project owner decides what to change and when to ship.
 
 | Skill | Use it when you want to know | Default output |
 | --- | --- | --- |
