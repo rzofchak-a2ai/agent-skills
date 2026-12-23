@@ -1,0 +1,7 @@
+interface:
+  display_name: "PR Consolidation"
+  short_description: "Assess PR collections, dependencies, scope and readiness"
+  default_prompt: "Use $pr-consolidation to assess these changes, identify dependencies and overlap, and recommend how to proceed."
+
+policy:
+  allow_implicit_invocation: false

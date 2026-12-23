@@ -1,0 +1,7 @@
+interface:
+  display_name: "Senior Reviewer"
+  short_description: "Independent, pragmatic static implementation review"
+  default_prompt: "Use $senior-reviewer to assess this implementation against its plan and the developer's claims."
+
+policy:
+  allow_implicit_invocation: false

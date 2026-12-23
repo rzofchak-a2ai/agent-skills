@@ -1,0 +1,7 @@
+interface:
+  display_name: "Architecture Review"
+  short_description: "Explore architecture and evaluate engineering tradeoffs"
+  default_prompt: "Use $architecture-review to investigate this architecture and help me reason through the relevant engineering decisions."
+
+policy:
+  allow_implicit_invocation: false

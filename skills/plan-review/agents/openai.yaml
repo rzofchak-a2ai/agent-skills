@@ -1,0 +1,7 @@
+interface:
+  display_name: "Plan Review"
+  short_description: "Evaluate development plans at adjustable review depths"
+  default_prompt: "Use $plan-review to evaluate this proposed plan for correctness, feasibility, scope, and implementation readiness."
+
+policy:
+  allow_implicit_invocation: false
