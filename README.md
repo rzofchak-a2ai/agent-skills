@@ -25,7 +25,7 @@ for skill in plan-review senior-reviewer architecture-review pr-consolidation; d
 done
 ```
 
-Open a fresh Codex session and select the skill by name. All four have implicit invocation disabled. Review changes to this checkout before updating it, since the links use the files here directly.
+Open a fresh agent session and select the skill by name. All four have implicit invocation disabled. Review changes to this checkout before updating it, since the links use the files here directly.
 
 ## Try a review
 
